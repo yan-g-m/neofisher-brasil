@@ -17,13 +17,13 @@ Este repositório testa essa hipótese com dados do Brasil de 2004 a 2026, usand
 
 **Não há evidência do efeito neofisheriano no Brasil.** Nenhuma especificação mostra alta persistente dos preços ou das expectativas de inflação de longo prazo depois de um aperto monetário.
 
-Há, porém, uma **alta de preços transitória, de 6 a 12 meses**, depois de surpresas sobre a trajetória futura dos juros. Ela vem sobretudo dos preços administrados (combustíveis, energia), que sobem já no mês do choque, e aparece quase só quando o real se desvaloriza no dia da reunião. Isso aponta para repasse cambial, reajustes administrados e risco fiscal, e não para o mecanismo neofisheriano de expectativas.
+Há, porém, uma **alta transitória da inflação no primeiro ano** depois de surpresas sobre a trajetória futura dos juros. O nível de preços sobe um degrau e depois fica estável: a inflação volta ao ritmo normal, em vez de ficar mais alta, como a tese neofisheriana exigiria. Ela vem sobretudo dos preços administrados (combustíveis, energia), que sobem já no mês do choque, e aparece quase só quando o real se desvaloriza no dia da reunião. Isso aponta para repasse cambial, reajustes administrados e risco fiscal, e não para o mecanismo neofisheriano de expectativas.
 
 ## Principais achados
 
 | Resultado | Estimativa | Robustez |
 |---|---|---|
-| Choque de trajetória: nível de preços aos 6 meses | +0,8% por 1 p.p. de alta na DI de 12 meses (t = 2,8) | Instrumento forte (F efetivo de 24 a 26). Intervalo de Anderson-Rubin a 90%: +0,35% a +1,3%. Desaparece entre 18 e 36 meses |
+| Choque de trajetória: nível de preços aos 6 meses | +0,8% por 1 p.p. de alta na DI de 12 meses (t = 2,8) | Instrumento forte (F efetivo de 24 a 26). Intervalo de Anderson-Rubin a 90%: +0,35% a +1,3%. Deixa de ser significativo a partir de 18 meses; depois de dois anos o nível de preços fica estável |
 | Choque de trajetória: expectativa de inflação para 12 meses | +0,43 p.p. aos 12 meses (t = 1,9), some depois | Teste adicional, definido depois dos primeiros resultados |
 | Choque de trajetória: preços monitorados | +0,67% no mês do choque (t = 2,4) e +2,2% aos 6 meses (t = 2,6); zero aos 12 meses | Responde pela maior parte da alta do IPCA cheio; a alta some nos preços livres |
 | Choque de trajetória: separação pelo câmbio | 59% das surpresas (83% da variância) vieram com o real se desvalorizando; só esse grupo gera a alta de preços | Heterogeneidade descritiva, não prova o canal |
