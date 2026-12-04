@@ -68,7 +68,8 @@ Requisitos: R 4.3 ou superior e RStudio. Os dados são baixados das APIs públic
 
 ```r
 # 1. Abra o arquivo .Rproj no RStudio
-# 2. Instale as versões exatas dos pacotes
+# 2. Instale o renv e as versões exatas dos pacotes
+install.packages("renv")
 renv::restore()
 # 3. Rode todos os scripts em ordem
 source("scripts/00_executar_tudo.R")
@@ -109,3 +110,7 @@ A série de surpresas do Copom (`dados/tratados/fatores_surpresa_copom_decompost
 - Mertens, K. e Ravn, M. (2013). The dynamic effects of personal and corporate income tax changes in the United States. *American Economic Review*.
 - Montiel Olea, J. L. e Pflueger, C. (2013). A robust test for weak instruments. *Journal of Business & Economic Statistics*.
 - Bocola, L., Dovis, A., Jørgensen, K. e Kirpalani, R. Monetary policy without an anchor. *ECB Working Paper* 3218.
+
+## Licença
+
+O código está sob licença MIT. Os dados de origem pertencem às respectivas fontes (BCB, B3, IBGE e Yahoo Finance) e seguem os termos de uso de cada uma.
