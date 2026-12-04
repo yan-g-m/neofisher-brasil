@@ -1,0 +1,7 @@
+versao,defasagens,estatistica,valor_critico_5,rejeita_raiz_unitaria_5,data_quebra
+original,3,-6.381,-4.8,TRUE,2003-04-01
+original,6,-5.645,-4.8,TRUE,2003-05-01
+original,12,-4.827,-4.8,TRUE,2004-08-01
+sem outliers aditivos,3,-6.149,-4.8,TRUE,2003-04-01
+sem outliers aditivos,6,-5.329,-4.8,TRUE,2003-05-01
+sem outliers aditivos,12,-4.613,-4.8,FALSE,2004-08-01

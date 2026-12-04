@@ -1,0 +1,168 @@
+numero_reuniao,data_evento,titulo_comunicado,tipo_evento,dia_semana,evento_principal,data_coleta_api,ano,reuniao,meta_decidida,mediana_vespera,surpresa_focus_pb,fator_nivel_pb,retorno_ibov,surpresa_focus_monetaria_pb
+116,2006-01-18,116ª reunião - Nota à Imprensa - 116ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R1/2006,17.25,17.25,0,-14.80810562545378,2.8985142950942304,0
+117,2006-03-08,117ª reunião - Nota à Imprensa - 117ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R2/2006,16.5,16.5,0,-3.836728498394391,-2.6550111836010917,0
+118,2006-04-19,118ª reunião - Nota à Imprensa - 118ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R3/2006,15.75,15.75,0,1.508073197166251,-0.40896773973492334,0
+119,2006-05-31,119ª reunião - Nota à Imprensa - 119ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R4/2006,15.25,15.25,0,-9.811060571198926,3.279865335189543,0
+120,2006-07-19,120ª reunião - Nota à Imprensa - 120ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R5/2006,14.75,14.75,0,-3.8825303464087018,-2.5830271848501196,0
+121,2006-08-30,121ª reunião - Nota à Imprensa - 121ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R6/2006,14.25,14.5,-25,-15.964413364749923,-0.22330976265873573,0
+122,2006-10-18,122ª reunião - Nota à Imprensa - 122ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R7/2006,13.75,13.75,0,-6.809829143570693,0.603047983789842,0
+123,2006-11-29,123ª reunião - Nota à Imprensa - 123ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2006,R8/2006,13.25,13.25,0,-9.2306659551735315,-0.0905818755173286,0
+124,2007-01-24,124ª reunião - Nota à Imprensa - 124ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R1/2007,13,13,0,7.242068440493584,-0.6172928388423115,0
+125,2007-03-07,125ª reunião - Nota à Imprensa - 125ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R2/2007,12.75,12.75,0,1.7493458525318113,1.8553235562520505,0
+126,2007-04-18,126ª reunião - Nota à Imprensa - 126ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R3/2007,12.5,12.5,0,1.0327342221751008,0.10669731806714391,0
+127,2007-06-06,127ª reunião - Nota à Imprensa - 127ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R4/2007,12,12,0,-12.169714384847508,0.538423780356653,0
+128,2007-07-18,128ª reunião - Nota à Imprensa - 128ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R5/2007,11.5,11.5,0,-3.409185581727912,0.9837477006349354,0
+129,2007-09-05,129ª reunião - Nota à Imprensa - 129ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R6/2007,11.25,11.25,0,-4.797947799020555,0.29547540698523916,0
+130,2007-10-17,130ª reunião - Nota à Imprensa - 130ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R7/2007,11.25,11.25,0,6.361389906051994,0.10596655928113248,0
+131,2007-12-05,131ª reunião - Nota à Imprensa - 131ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2007,R8/2007,11.25,11.25,0,-0.26059836903323075,1.320408721738622,0
+132,2008-01-23,132ª reunião - Nota à Imprensa - 132ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R1/2008,11.25,11.25,0,0.8865463211664727,5.781480592926154,0
+133,2008-03-05,133ª reunião - Nota à Imprensa - 133ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R2/2008,11.25,11.25,0,-3.1822328724144797,-2.592540422572594,0
+134,2008-04-16,134ª reunião - Nota à Imprensa - 134ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R3/2008,11.75,11.5,25,14.988931477865986,0.6215833041477917,0
+135,2008-06-04,135ª reunião - Nota à Imprensa - 135ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R4/2008,12.25,12.25,0,-4.114077451206887,3.6628161791217178,0
+136,2008-07-23,136ª reunião - Nota à Imprensa - 136ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R5/2008,13,12.75,25,16.164087460307037,-3.4011236783774614,25
+137,2008-09-10,137ª reunião - Nota à Imprensa - 137ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R6/2008,13.75,13.75,0,6.661134623428327,3.2449850713030193,0
+138,2008-10-29,138ª reunião - Nota à Imprensa - 138ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R7/2008,13.75,14,-25,-0.6996004622319817,7.207035244654156,-25
+139,2008-12-10,139ª reunião - Nota à Imprensa - 139ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2008,R8/2008,13.75,13.75,0,3.8553306382710946,-1.251257891990769,0
+140,2009-01-21,140ª reunião - Nota à Imprensa - 140ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R1/2009,12.75,13,-25,-14.662766625431471,-1.6981712950524572,0
+141,2009-03-11,141ª reunião - Nota à Imprensa - 141ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R2/2009,11.25,11.75,-50,-7.427848853315155,0.890240239421365,-50
+142,2009-04-29,142ª reunião - Nota à Imprensa - 142ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R3/2009,10.25,10.25,0,-2.4865210007555443,0.133309371499256,0
+143,2009-06-10,143ª reunião - Nota à Imprensa - 143ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R4/2009,9.25,9.5,-25,-27.4102629871767,0.2748461564322228,-25
+144,2009-07-22,144ª reunião - Nota à Imprensa - 144ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R5/2009,8.75,8.75,0,0.14360034131362678,2.191623471636587,0
+145,2009-09-02,145ª reunião - Nota à Imprensa - 145ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R6/2009,8.75,8.75,0,2.727516339834385,0.5778958050498788,0
+146,2009-10-21,146ª reunião - Nota à Imprensa - 146ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R7/2009,8.75,8.75,0,-2.0296158292533923,0.9861728140566794,0
+147,2009-12-09,147ª reunião - Nota à Imprensa - 147ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2009,R8/2009,8.75,8.75,0,-2.3738059576784645,1.0472525140515965,0
+148,2010-01-27,148ª reunião - Nota à Imprensa - 148ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R1/2010,8.75,8.75,0,-3.9185478988915383,0.7929138880729169,0
+149,2010-03-17,149ª reunião - Nota à Imprensa - 149ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R2/2010,8.75,8.75,0,-15.37439483484343,-0.03729737527098139,0
+150,2010-04-28,150ª reunião - Nota à Imprensa - 150ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R3/2010,9.5,9.25,25,9.64703306107002,1.9639058338849575,0
+151,2010-06-09,151ª reunião - Nota à Imprensa - 151ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R4/2010,10.25,10.25,0,4.313967452683813,2.5216548770987526,0
+152,2010-07-21,152ª reunião - Nota à Imprensa - 152ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R5/2010,10.75,11,-25,-6.545021091801611,1.952068128286713,-25
+153,2010-09-01,153ª reunião - Nota à Imprensa - 153ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R6/2010,10.75,10.75,0,-1.7093476990850018,-0.3958744647595774,0
+154,2010-10-20,154ª reunião - Nota à Imprensa - 154ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R7/2010,10.75,10.75,0,-0.37420502750489854,-1.0752868552138746,0
+155,2010-12-08,155ª reunião - Nota à Imprensa - 155ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2010,R8/2010,10.75,10.75,0,-9.979906191856202,-0.4351220353929686,0
+156,2011-01-19,156ª reunião - Nota à Imprensa - 156ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R1/2011,11.25,11.25,0,-1.3963770899684766,-0.7105029172961099,0
+157,2011-03-02,157ª reunião - Nota à Imprensa - 157ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R2/2011,11.75,11.75,0,-0.653682650233052,1.2759720623830446,0
+158,2011-04-20,158ª reunião - Nota à Imprensa - 158ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R3/2011,12,12.25,-25,-4.132202278781237,-0.1283294960865379,0
+159,2011-06-08,159ª reunião - Nota à Imprensa - 159ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R4/2011,12.25,12.25,0,2.3081688612192237,0.6893198944210608,0
+160,2011-07-20,160ª reunião - Nota à Imprensa - 160ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R5/2011,12.5,12.5,0,-0.6402772573923038,1.9149040091184495,0
+161,2011-08-31,161ª reunião - Nota à Imprensa - 161ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R6/2011,12,12.5,-50,-37.78653846967307,2.832328788649628,-50
+162,2011-10-19,162ª reunião - Nota à Imprensa - 162ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R7/2011,11.5,11.5,0,-0.05565572305119628,-1.7545597656326857,0
+163,2011-11-30,163ª reunião - Nota à Imprensa - 163ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2011,R8/2011,11,11,0,1.8627670573867188,2.2049616115605684,0
+164,2012-01-18,164ª reunião - Nota à Imprensa - 164ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R1/2012,10.5,10.5,0,-4.198611440713688,0.32996390633153394,0
+165,2012-03-07,165ª reunião - Nota à Imprensa - 165ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R2/2012,9.75,10,-25,-12.725160856427376,1.3406256832701122,-25
+166,2012-04-18,166ª reunião - Nota à Imprensa - 166ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R3/2012,9,9,0,-9.258154358183615,-0.6240667243493637,0
+167,2012-05-30,167ª reunião - Nota à Imprensa - 167ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R4/2012,8.5,8.5,0,0.39612169211625253,1.2780906839454902,0
+168,2012-07-11,168ª reunião - Nota à Imprensa - 168ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R5/2012,8,8,0,-2.859068790383132,-0.2766615466890491,0
+169,2012-08-29,169ª reunião - Nota à Imprensa - 169ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R6/2012,7.5,7.5,0,-1.3777944528745094,-0.19716473126505096,0
+170,2012-10-10,170ª reunião - Nota à Imprensa - 170ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R7/2012,7.25,7.5,-25,-0.8294701590477961,1.2005109408349928,-25
+171,2012-11-28,171ª reunião - Nota à Imprensa - 171ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2012,R8/2012,7.25,7.25,0,0.02190823844552198,2.297464503372568,0
+172,2013-01-16,172ª reunião - Nota à Imprensa - 172ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R1/2013,7.25,7.25,0,-0.9938242667375088,0.6565545721102863,0
+173,2013-03-06,173ª reunião - Nota à Imprensa - 173ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R2/2013,7.25,7.25,0,-0.23896291262332972,1.5532863005383928,0
+174,2013-04-17,174ª reunião - Nota à Imprensa - 174ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R3/2013,7.5,7.25,25,-18.031594012254285,0.5356077982401708,0
+175,2013-05-29,175ª reunião - Nota à Imprensa - 175ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R4/2013,8,7.75,25,15.786139459646286,-2.088090587632621,25
+176,2013-07-10,176ª reunião - Nota à Imprensa - 176ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R5/2013,8.5,8.5,0,-1.6329479256070023,2.481969568760578,0
+177,2013-08-28,177ª reunião - Nota à Imprensa - 177ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R6/2013,9,9,0,1.257118566189371,0.11023260192868622,0
+178,2013-10-09,178ª reunião - Nota à Imprensa - 178ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R7/2013,9.5,9.5,0,6.985628229978392,0.8508270569221259,0
+179,2013-11-27,179ª reunião - Nota à Imprensa - 179ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2013,R8/2013,10,10,0,0.9888872814720056,-0.0269988816389181,0
+180,2014-01-15,180ª reunião - Nota à Imprensa - 180ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R1/2014,10.5,10.25,25,14.241272439880742,-0.8196356544015673,25
+181,2014-02-26,181ª reunião - Nota à Imprensa - 181ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R2/2014,10.75,10.75,0,-3.57845205753072,2.1400727574934977,0
+182,2014-04-02,182ª reunião - Nota à Imprensa - 182ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R3/2014,11,11,0,1.0986076194268644,-0.5683321313587691,0
+183,2014-05-28,183ª reunião - Nota à Imprensa - 183ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R4/2014,11,11,0,-1.642910182280365,-0.7646944651706445,0
+184,2014-07-16,184ª reunião - Nota à Imprensa - 184ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R5/2014,11,11,0,0.6409133545591045,-0.14188857842720295,0
+185,2014-09-03,185ª reunião - Nota à Imprensa - 185ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R6/2014,11,11,0,0.6084034867030909,-1.6912101840505955,0
+186,2014-10-29,186ª reunião - Nota à Imprensa - 186ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R7/2014,11.25,11,25,24.876309330424306,2.491762213989488,0
+187,2014-12-03,187ª reunião - Nota à Imprensa - 187ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2014,R8/2014,11.75,11.5,25,-2.630564856455793,-1.721538077648692,25
+188,2015-01-21,188ª reunião - Nota à Imprensa - 188ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R1/2015,12.25,12.25,0,4.034587985356324,0.44391814819634184,0
+189,2015-03-04,189ª reunião - Nota à Imprensa - 189ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R2/2015,12.75,12.75,0,1.843489418321941,-0.20429826708503068,0
+190,2015-04-29,190ª reunião - Nota à Imprensa - 190ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R3/2015,13.25,13.25,0,6.606845475495644,1.620775210784419,0
+191,2015-06-03,191ª reunião - Nota à Imprensa - 191ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R4/2015,13.75,13.75,0,5.133692464932466,-1.032911827638603,0
+192,2015-07-29,192ª reunião - Nota à Imprensa - 192ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R5/2015,14.25,14.25,0,5.6547883486937405,-0.6950158791224073,0
+193,2015-09-02,193ª reunião - Nota à Imprensa - 193ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R6/2015,14.25,14.25,0,-4.134958822890532,1.9226852538211043,0
+194,2015-10-21,194ª reunião - Nota à Imprensa - 194ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R7/2015,14.25,14.25,0,-3.0398852627435824,1.5739053560766043,0
+195,2015-11-25,195ª reunião - Nota à Imprensa - 195ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2015,R8/2015,14.25,14.25,0,-1.6755608554333112,0.5935366791060301,0
+196,2016-01-20,196ª reunião - Nota à Imprensa - 196ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R1/2016,14.25,14.75,-50,-18.646760169671825,0.1910777896192485,-50
+197,2016-03-02,197ª reunião - Nota à Imprensa - 197ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R2/2016,14.25,14.25,0,0.6084181772111001,4.9963695918703985,0
+198,2016-04-27,198ª reunião - Nota à Imprensa - 198ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R3/2016,14.25,14.25,0,1.3908212683108927,-0.30517534485258724,0
+199,2016-06-08,199ª reunião - Nota à Imprensa - 199ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R4/2016,14.25,14.25,0,2.9394905829004725,-0.9946844446570612,0
+200,2016-07-20,200ª reunião - Nota à Imprensa - 200ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R5/2016,14.25,14.25,0,1.4713581639346187,0.11128875277511148,0
+201,2016-08-31,201ª reunião - Nota à Imprensa - 201ª. Reunião,reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R6/2016,14.25,14.25,0,0.5597386543647744,0.5769064624107028,0
+202,2016-10-19,"202ª reunião - Copom reduz a taxa Selic para 14,00% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R7/2016,14,14,0,9.02463253846424,0.5214234706114536,0
+203,2016-11-30,"203ª reunião - Copom reduz a taxa Selic para 13,75% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2016,R8/2016,13.75,13.75,0,1.4275767075209218,-3.9523152835672657,0
+204,2017-01-11,"204ª reunião - Copom reduz a taxa Selic para 13,00% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R1/2017,13,13.25,-25,-19.436469895710378,2.38618916558292,-25
+205,2017-02-22,"205ª reunião - Copom reduz a taxa Selic para 12,25% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R2/2017,12.25,12.25,0,1.1467543064988257,-1.659709838842436,0
+206,2017-04-12,"206ª reunião - Copom reduz a taxa Selic para 11,25% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R3/2017,11.25,11.25,0,-1.043154401403428,-1.68251573943302,0
+207,2017-05-31,"207ª reunião - Copom reduz a taxa Selic para 10,25% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R4/2017,10.25,10.25,0,-3.613207602166428,-0.6752025651869704,0
+208,2017-07-26,"208ª reunião - Copom reduz a taxa Selic para 9,25% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R5/2017,9.25,9.25,0,-8.184337942703404,0.4083267370538075,0
+209,2017-09-06,"209ª reunião - Copom reduz a taxa Selic para 8,25% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R6/2017,8.25,8.25,0,-2.466136008306907,-0.45463622144146854,0
+210,2017-10-25,"210ª reunião - Copom reduz a taxa Selic para 7,50% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R7/2017,7.5,7.5,0,-4.454617512955208,-1.0159558306347092,0
+211,2017-12-06,"211ª reunião - Copom reduz a taxa Selic para 7,00% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2017,R8/2017,7,7,0,-1.8491382150979676,-1.0716716060190847,0
+212,2018-02-07,"212ª reunião - Copom reduz a taxa Selic para 6,75% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R1/2018,6.75,6.75,0,0.19290542154771428,-1.5021584954963263,0
+213,2018-03-21,"213ª reunião - Copom reduz taxa Selic para 6,50% ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R2/2018,6.5,6.5,0,-2.807371427986646,-0.24625185497613025,0
+214,2018-05-16,"214ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R3/2018,6.5,6.25,25,16.143802740884205,-3.426542478004848,25
+215,2018-06-20,"215ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R4/2018,6.5,6.5,0,-2.720948095845636,-2.8806897756889622,0
+216,2018-08-01,"216ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R5/2018,6.5,6.5,0,-0.5776558876091425,0.4215459969949295,0
+217,2018-09-19,"217ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R6/2018,6.5,6.5,0,-3.1202190945029376,-0.06782480984324164,0
+218,2018-10-31,"218ª reunião - Copom mantém taxa Selic em 6,50 % a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R7/2018,6.5,6.5,0,-0.08072417567139895,1.1317034167424005,0
+219,2018-12-12,"219ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2018,R8/2018,6.5,6.5,0,1.2724396161631544,0.985049294454019,0
+220,2019-02-06,"220ª reunião - Copom mantém taxa Selic em 6,50 % a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R1/2019,6.5,6.5,0,0.01394250494387646,-0.24333228963614137,0
+221,2019-03-20,"221ª reunião - Copom mantém taxa Selic em 6,50 % ao ano",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R2/2019,6.5,6.5,0,1.5732877416411195,-1.3472504439654258,0
+222,2019-05-08,"222ª reunião - Copom mantém taxa Selic em 6,50 % a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R3/2019,6.5,6.5,0,0.4629475947349352,-0.8287644925683871,0
+223,2019-06-19,"223ª reunião - Copom mantém taxa Selic em 6,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R4/2019,6.5,6.5,0,2.9748462645927978,1.690465135369805,0
+224,2019-07-31,"224ª reunião - Copom reduz taxa Selic para 6,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R5/2019,6,6.25,-25,-8.805122558535837,0.3079369692022495,-25
+225,2019-09-18,"225ª reunião - Copom reduz taxa Selic para 5,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R6/2019,5.5,5.5,0,-2.240711505814425,-0.18480311285731169,0
+226,2019-10-30,"226ª reunião - Copom reduz taxa Selic para 5,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R7/2019,5,5,0,0.8519913640525599,-1.1019088621021047,0
+227,2019-12-11,"227ª reunião - Copom reduz taxa Selic para 4,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2019,R8/2019,4.5,4.5,0,-3.165229226930064,1.1077168705093998,0
+228,2020-02-05,"228ª reunião - Copom reduz taxa Selic para 4,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R1/2020,4.25,4.25,0,-2.160971656568274,-0.7248602350995739,0
+229,2020-03-18,"229ª reunião - Copom reduz a taxa Selic para 3,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R2/2020,3.75,4,-25,-8.85629065080787,2.125395215922858,-25
+230,2020-05-06,"230ª reunião - Copom reduz a taxa Selic para 3,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R3/2020,3,3.25,-25,-17.386739077798264,-1.2024345966588172,0
+231,2020-06-17,"231ª reunião - Copom reduz a taxa Selic para 2,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R4/2020,2.25,2.25,0,-4.978106553918806,0.603115480668192,0
+232,2020-08-05,"232ª reunião - Copom reduz a taxa Selic para 2,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R5/2020,2,2,0,-5.536866810234689,1.2796896197694836,0
+233,2020-09-16,"233ª reunião - Copom mantém a taxa Selic em 2,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R6/2020,2,2,0,1.3464114819446276,0.42247802785298483,0
+234,2020-10-28,"234ª reunião - Copom mantém a taxa Selic em 2,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R7/2020,2,2,0,-2.4421775857679955,1.2638810393912965,0
+235,2020-12-09,"235ª reunião - Copom mantém a taxa Selic em 2,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2020,R8/2020,2,2,0,-0.3521292138983356,1.9937950212869904,0
+236,2021-01-20,"236ª reunião - Copom mantém a taxa Selic em 2,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R1/2021,2,2,0,-0.09131062452399036,-1.0623611888438016,0
+237,2021-03-17,"237ª reunião - Copom eleva a taxa Selic para 2,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R2/2021,2.75,2.5,25,22.061387250494295,-1.481546996799936,25
+238,2021-05-05,"238ª reunião - Copom eleva a taxa Selic para 3,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R3/2021,3.5,3.5,0,3.2620580818067566,0.2981399790718489,0
+239,2021-06-16,"239ª reunião - Copom eleva a taxa Selic para 4,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R4/2021,4.25,4.25,0,1.3805710367012856,-0.9342666162041656,0
+240,2021-08-04,"240ª reunião - Copom eleva a taxa Selic para 5,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R5/2021,5.25,5.25,0,2.68899216473881,-0.1380251129023063,0
+241,2021-09-22,"241ª reunião - Copom eleva a taxa Selic para 6,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R6/2021,6.25,6.25,0,0.9517082846595863,1.5746130428904783,0
+242,2021-10-27,"242ª reunião - Copom eleva a taxa Selic para 7,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R7/2021,7.75,7.5,25,-3.3542987318862916,-0.6205576622455162,25
+243,2021-12-08,"243ª reunião - Copom eleva a taxa Selic para 9,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2021,R8/2021,9.25,9.25,0,3.631794749797008,-1.6839105461314938,0
+244,2022-02-02,"244ª reunião - Copom eleva a taxa Selic para 10,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R1/2022,10.75,10.75,0,4.0092281927167575,-0.4154443853010653,0
+245,2022-03-16,"245ª reunião - Copom eleva a taxa Selic para 11,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R2/2022,11.75,11.75,0,0.2184442271632309,1.7521457398701548,0
+246,2022-05-04,"246ª reunião - Copom eleva a taxa Selic para 12,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R3/2022,12.75,12.75,0,4.063943169420804,-2.845994522996364,0
+247,2022-06-15,"247ª reunião - Copom eleva a taxa Selic para 13,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R4/2022,13.25,13.25,0,0.32554688240911256,-2.9434791138744347,0
+248,2022-08-03,"248ª reunião - Copom eleva a taxa Selic para 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R5/2022,13.75,13.75,0,5.472327466735623,2.0194612849683407,0
+249,2022-09-21,"249ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R6/2022,13.75,13.75,0,-2.279236619017468,1.8885015643669616,0
+250,2022-10-26,"250ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R7/2022,13.75,13.75,0,0.5699175333105572,1.6508367251771077,0
+251,2022-12-07,"251ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2022,R8/2022,13.75,13.75,0,-1.4276494462829876,-1.9538399810321203,0
+252,2023-02-01,"252ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R1/2023,13.75,13.75,0,-0.5971649872170892,-2.131129350016161,0
+253,2023-03-22,"253ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R2/2023,13.75,13.75,0,2.152026821473188,-2.3165656133478185,0
+254,2023-05-03,"254ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R3/2023,13.75,13.75,0,2.114476556079944,0.3696608138469472,0
+255,2023-06-21,"255ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R4/2023,13.75,13.75,0,2.5063246206030305,-1.2416914633101284,0
+256,2023-08-02,"256ª reunião - Copom reduz a taxa Selic para 13,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R5/2023,13.25,13.5,-25,-14.388295484330364,-0.22613855440402872,0
+257,2023-09-20,"257ª reunião - Copom reduz a taxa Selic para 12,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R6/2023,12.75,12.75,0,-1.7304150370680842,-2.1717767222469795,0
+258,2023-11-01,"258ª reunião - Copom reduz a taxa Selic para 12,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R7/2023,12.25,12.25,0,-0.8487778816929132,2.6646746462416493,0
+259,2023-12-13,"259ª reunião - Copom reduz a taxa Selic para 11,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2023,R8/2023,11.75,11.75,0,-1.117001057759291,1.0579914058932456,0
+260,2024-01-31,"260ª reunião - Copom reduz a taxa Selic para 11,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R1/2024,11.25,11.25,0,-1.6447705394552508,0.5690148942173557,0
+261,2024-03-20,"261ª reunião - Copom reduz a taxa Selic para 10,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R2/2024,10.75,10.75,0,-2.019223186910243,-0.7509246896761935,0
+262,2024-05-08,"262ª reunião - Copom reduz a taxa Selic para 10,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R3/2024,10.5,10.5,0,3.0879330553368787,-1.0036215867398086,0
+263,2024-06-19,"263ª reunião - Copom mantém a taxa Selic em 10,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R4/2024,10.5,10.5,0,-0.2919266040365845,0.15371388154596383,0
+264,2024-07-31,"264ª reunião - Copom mantém a taxa Selic em 10,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R5/2024,10.5,10.5,0,-0.2272193354173967,-0.20153155064259556,0
+265,2024-09-18,"265ª reunião - Copom eleva a taxa Selic para 10,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R6/2024,10.75,10.75,0,1.148812496801417,-0.4683919516628995,0
+266,2024-11-06,"266ª reunião - Copom eleva a taxa Selic para 11,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R7/2024,11.25,11.25,0,4.609866409946409,-0.5068793229482798,0
+267,2024-12-11,"267ª reunião - Copom eleva a taxa Selic para 12,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2024,R8/2024,12.25,12,25,11.715592265995282,-2.778358537217771,25
+268,2025-01-29,"268ª reunião - Copom eleva a taxa Selic para 13,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R1/2025,13.25,13.25,0,6.326188210871752,2.7811415201105314,0
+269,2025-03-19,"269ª reunião - Copom eleva a taxa Selic para 14,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R2/2025,14.25,14.25,0,4.354713691700678,-0.4182065589380538,0
+270,2025-05-07,"270ª reunião - Copom eleva a taxa Selic para 14,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R3/2025,14.75,14.75,0,7.159545879609308,2.1022173858916964,0
+271,2025-06-18,"271ª reunião - Copom eleva a taxa Selic para 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R4/2025,15,14.75,25,10.084363386096095,-1.160860360541788,25
+272,2025-07-30,"272ª reunião - Copom mantém a taxa Selic em 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R5/2025,15,15,0,-0.9986769225562584,-0.6882349931289211,0
+273,2025-09-17,"273ª reunião - Copom mantém a taxa Selic em 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R6/2025,15,15,0,0.1639693439785227,-0.06458395107240797,0
+274,2025-11-05,"274ª reunião - Copom mantém a taxa Selic em 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R7/2025,15,15,0,0.6933353591464787,0.02935104853232286,0
+275,2025-12-10,"275ª reunião - Copom mantém a taxa Selic em 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2025,R8/2025,15,15,0,1.1480276676542809,0.07163864268373553,0
+276,2026-01-28,"276ª reunião - Copom mantém a taxa Selic em 15,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R1/2026,15,15,0,5.732264434426654,-0.8466033030128168,0
+277,2026-03-18,"277ª reunião - Copom reduz a taxa Selic para 14,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R2/2026,14.75,14.75,0,-4.271758020607303,0.3506426013726651,0
+278,2026-04-29,"278ª reunião - Copom reduz a taxa Selic para 14,50% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R3/2026,14.5,14.5,0,-1.33992445013291,1.3804147513524725,0
+279,2026-06-17,"279ª reunião - Copom reduz a taxa Selic para 14,25% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R4/2026,14.25,14.25,0,-8.832018192749873,-0.104534179125742,0
+280,2026-08-05,"280ª reunião - Copom reduz a taxa Selic para 14,00% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R5/2026,14,14,0,-1.7216611866726972,-1.2341921646475549,0
+281,2026-09-16,"281ª reunião - Copom reduz a taxa Selic para  13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R6/2026,13.75,13.75,0,-1.2449950622666934,0.23900533528400575,0
+282,2026-11-04,"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",reunião ordinária,Wednesday,TRUE,2026-12-04,2026,R7/2026,13.75,13.5,25,4.203997318886411,-0.8221621354280108,25

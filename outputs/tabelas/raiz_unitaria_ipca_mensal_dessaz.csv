@@ -1,0 +1,10 @@
+versao,teste,hipotese_nula,estatistica,valor_critico_5,rejeita_h0_5
+nível,ADF,raiz unitária,-6.962,-2.87,TRUE
+nível,PP,raiz unitária,-9.09,-2.871,TRUE
+nível,KPSS,estacionária,0.277,0.463,FALSE
+nível sem outliers aditivos,ADF,raiz unitária,-5.68,-2.87,TRUE
+nível sem outliers aditivos,PP,raiz unitária,-8.111,-2.871,TRUE
+nível sem outliers aditivos,KPSS,estacionária,0.256,0.463,FALSE
+1ª diferença,ADF,raiz unitária,-7.173,-2.87,TRUE
+1ª diferença,PP,raiz unitária,-34.508,-2.871,TRUE
+1ª diferença,KPSS,estacionária,0.029,0.463,FALSE

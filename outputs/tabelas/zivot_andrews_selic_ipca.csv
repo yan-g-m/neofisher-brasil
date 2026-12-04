@@ -1,0 +1,13 @@
+serie,versao,defasagens,estatistica,valor_critico_5,rejeita_raiz_unitaria_5,data_quebra
+Selic,original,3,-5.198,-4.8,TRUE,2021-09-01
+Selic,original,6,-4.328,-4.8,FALSE,2021-07-01
+Selic,original,12,-3.905,-4.8,FALSE,2021-09-01
+Selic,sem outliers aditivos,3,-4.961,-4.8,TRUE,2021-09-01
+Selic,sem outliers aditivos,6,-4.357,-4.8,FALSE,2021-07-01
+Selic,sem outliers aditivos,12,-3.843,-4.8,FALSE,2021-09-01
+IPCA 12m,original,3,-4.478,-4.8,FALSE,2003-09-01
+IPCA 12m,original,6,-4.453,-4.8,FALSE,2005-04-01
+IPCA 12m,original,12,-3.454,-4.8,FALSE,2004-08-01
+IPCA 12m,sem outliers aditivos,3,-4.478,-4.8,FALSE,2003-09-01
+IPCA 12m,sem outliers aditivos,6,-4.453,-4.8,FALSE,2005-04-01
+IPCA 12m,sem outliers aditivos,12,-3.454,-4.8,FALSE,2004-08-01

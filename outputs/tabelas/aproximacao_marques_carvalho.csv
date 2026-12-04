@@ -1,0 +1,5 @@
+amostra,meses,estatistica_adf_inflacao,estatistica_adf_selic,adf_critico_5,po_estatistica,po_critico_5,cointegradas_5,beta_dols,t_beta_dols
+1. jul/1994 a dez/2019,306,-4.6,-4.19,-2.87,313.65,55.2202,TRUE,0.26,2.16
+2. jul/1999 a dez/2019,246,-3.75,-1.21,-2.88,153.93,55.2202,TRUE,0.35,2.87
+3. jul/1999 até hoje,328,-7.64,-2.12,-2.87,204.77,55.2202,TRUE,0.25,2.07
+4. jan/2004 até hoje,274,-7.17,-3.31,-2.87,155.38,55.2202,TRUE,0.02,0.24
